@@ -1,5 +1,492 @@
 [
   {
+    "code": "CO-1129-01",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Wave crochet-lace shirt and tiered maxi skirt set",
+    "note": "Button-up collared shirt with wavy open-work crochet lace panels across body and sleeves, with a matching tiered maxi skirt with lattice lace inserts and a scalloped wave-lace hem. Colours: taupe, periwinkle blue, olive green, white, pink.",
+    "image": "photos/2026-11-29/CO-1129-01-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-01-01.webp",
+      "photos/2026-11-29/CO-1129-01-02.webp",
+      "photos/2026-11-29/CO-1129-01-03.webp",
+      "photos/2026-11-29/CO-1129-01-04.webp",
+      "photos/2026-11-29/CO-1129-01-05.webp"
+    ],
+    "colors": [
+      "taupe",
+      "periwinkle blue",
+      "olive green",
+      "white",
+      "pink"
+    ],
+    "sizes": "",
+    "source": "01-taupe.jpg",
+    "sources": [
+      "01-taupe.jpg",
+      "02-blue.jpg",
+      "03-green.jpg",
+      "04-white.jpg",
+      "05-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-02",
+    "date": "2026-11-29",
+    "category": "Tops",
+    "title": "Pleated marble-print asymmetric tie-neck top",
+    "note": "Micro-pleated satin top with an abstract marble print, high neck with a long tie scarf, wide sleeves and a pointed asymmetric hem. Colours: green, mustard yellow/brown.",
+    "image": "photos/2026-11-29/CO-1129-02-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-02-01.webp",
+      "photos/2026-11-29/CO-1129-02-02.webp"
+    ],
+    "colors": [
+      "green",
+      "mustard yellow/brown"
+    ],
+    "sizes": "",
+    "source": "01-green.jpg",
+    "sources": [
+      "01-green.jpg",
+      "02-yellow.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-03",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Contrast-stitch belted blazer and wide-leg trouser suit",
+    "note": "Double-breasted peplum blazer with gold buttons, white contrast topstitching and a self-tie belt, with matching wide-leg trousers. Colours: black, mocha.",
+    "image": "photos/2026-11-29/CO-1129-03-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-03-01.webp",
+      "photos/2026-11-29/CO-1129-03-02.webp"
+    ],
+    "colors": [
+      "black",
+      "mocha"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg",
+      "02-mocha.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-04",
+    "date": "2026-11-29",
+    "category": "Tops",
+    "title": "3D petal appliqué sheer shirt",
+    "note": "Sheer button-up shirt with a pointed collar, covered in raised hexagonal petal appliqués, with solid cuffs. Colours: black.",
+    "image": "photos/2026-11-29/CO-1129-04.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-04.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-05",
+    "date": "2026-11-29",
+    "category": "Trousers",
+    "title": "Pleated satin harem trousers",
+    "note": "Fluid satin trousers with a gold button, elastic back waist, front pleats and a dramatic draped harem silhouette. Colours: taupe, red, chartreuse, caramel.",
+    "image": "photos/2026-11-29/CO-1129-05-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-05-01.webp",
+      "photos/2026-11-29/CO-1129-05-02.webp",
+      "photos/2026-11-29/CO-1129-05-03.webp",
+      "photos/2026-11-29/CO-1129-05-04.webp"
+    ],
+    "colors": [
+      "taupe",
+      "red",
+      "chartreuse",
+      "caramel"
+    ],
+    "sizes": "",
+    "source": "01-taupe.jpg",
+    "sources": [
+      "01-taupe.jpg",
+      "02-red.jpg",
+      "03-chartreuse.jpg",
+      "04-caramel.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-06",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Pleated cascade-ruffle maxi dress with beaded fringe shoulders",
+    "note": "Sleeveless high-neck plisse maxi dress with structured shoulders trimmed in beaded fringe, a wrap sash belt and cascading petal ruffles down the skirt. Colours: burgundy, black, navy, chocolate brown, olive green, cream.",
+    "image": "photos/2026-11-29/CO-1129-06-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-06-01.webp",
+      "photos/2026-11-29/CO-1129-06-02.webp",
+      "photos/2026-11-29/CO-1129-06-03.webp",
+      "photos/2026-11-29/CO-1129-06-04.webp",
+      "photos/2026-11-29/CO-1129-06-05.webp",
+      "photos/2026-11-29/CO-1129-06-06.webp"
+    ],
+    "colors": [
+      "burgundy",
+      "black",
+      "navy",
+      "chocolate brown",
+      "olive green",
+      "cream"
+    ],
+    "sizes": "",
+    "source": "01-burgundy.jpg",
+    "sources": [
+      "01-burgundy.jpg",
+      "02-black.jpg",
+      "03-navy.jpg",
+      "04-brown.jpg",
+      "05-olive.jpg",
+      "06-cream.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-07",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Oversized paillette and fringe midi dress",
+    "note": "Sleeveless high-neck dress covered in large gold paillettes on the bodice, finished with a long swinging fringe skirt. Colours: olive gold.",
+    "image": "photos/2026-11-29/CO-1129-07.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-07.webp"
+    ],
+    "colors": [
+      "olive gold"
+    ],
+    "sizes": "",
+    "source": "01-olive.jpg",
+    "sources": [
+      "01-olive.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-08",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Metallic pinstripe mirror-disc top and skirt set",
+    "note": "Lurex pinstripe knit set with oversized batwing top and matching long skirt, scattered with mirrored disc paillettes. Colours: ivory/gold, black/silver, black/gold.",
+    "image": "photos/2026-11-29/CO-1129-08-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-08-01.webp",
+      "photos/2026-11-29/CO-1129-08-02.webp",
+      "photos/2026-11-29/CO-1129-08-03.webp"
+    ],
+    "colors": [
+      "ivory/gold",
+      "black/silver",
+      "black/gold"
+    ],
+    "sizes": "",
+    "source": "01-ivory.jpg",
+    "sources": [
+      "01-ivory.jpg",
+      "02-silver.jpg",
+      "03-gold.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-09",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Beaded lattice bodice tiered fringe dress",
+    "note": "Square-neck slip dress with a crystal-beaded lattice bodice and tiers of swinging fringe to the hem. Colours: navy, nude.",
+    "image": "photos/2026-11-29/CO-1129-09-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-09-01.webp",
+      "photos/2026-11-29/CO-1129-09-02.webp"
+    ],
+    "colors": [
+      "navy",
+      "nude"
+    ],
+    "sizes": "",
+    "source": "01-navy.jpg",
+    "sources": [
+      "01-navy.jpg",
+      "02-nude.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-10",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Ruched puff-sleeve poplin maxi dress",
+    "note": "Crisp cotton poplin maxi with a deep V-neck, voluminous gathered puff sleeves, a ruched corset-style waist panel with frill trim and a full flowing skirt. Colours: white.",
+    "image": "photos/2026-11-29/CO-1129-10.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-10.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-11",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Metallic floral jacquard halter maxi dress",
+    "note": "Halter-neck maxi with a gathered collar, gold metallic floral jacquard overlay and a bubble-draped hem over a satin underskirt. Colours: bronze/gold.",
+    "image": "photos/2026-11-29/CO-1129-11.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-11.webp"
+    ],
+    "colors": [
+      "bronze/gold"
+    ],
+    "sizes": "",
+    "source": "01-bronze.jpg",
+    "sources": [
+      "01-bronze.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-12",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Belted shirt dress with oversized buttons",
+    "note": "Cotton poplin midi shirt dress with a pointed collar, cuffed short sleeves, oversized covered buttons down the front and a self-tie waist belt. Colours: sky blue.",
+    "image": "photos/2026-11-29/CO-1129-12.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-12.webp"
+    ],
+    "colors": [
+      "sky blue"
+    ],
+    "sizes": "",
+    "source": "01-blue.jpg",
+    "sources": [
+      "01-blue.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-13",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Pearl-studded pinstripe twist-front top and trouser set",
+    "note": "Lurex pinstripe knit set with a plunging twist-front short-sleeve top and matching wide-leg trousers, dotted with gold bead studs. Colours: ivory/gold.",
+    "image": "photos/2026-11-29/CO-1129-13.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-13.webp"
+    ],
+    "colors": [
+      "ivory/gold"
+    ],
+    "sizes": "",
+    "source": "01-ivory.jpg",
+    "sources": [
+      "01-ivory.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-14",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Striped halter bubble-hem jumpsuit",
+    "note": "Cotton stripe halter-neck jumpsuit with a buttoned V-front, a gathered bubble peplum layer at the hip and relaxed cuffed wide legs. Colours: purple/white stripe.",
+    "image": "photos/2026-11-29/CO-1129-14.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-14.webp"
+    ],
+    "colors": [
+      "purple/white stripe"
+    ],
+    "sizes": "",
+    "source": "01-purple.jpg",
+    "sources": [
+      "01-purple.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-15",
+    "date": "2026-11-29",
+    "category": "Tops",
+    "title": "Striped shirt with oversized ruffle hem",
+    "note": "Pinstripe button-up shirt with a chest pocket, long sleeves and a dramatic wide flounce at the hem. Colours: lemon yellow stripe.",
+    "image": "photos/2026-11-29/CO-1129-15.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-15.webp"
+    ],
+    "colors": [
+      "lemon yellow stripe"
+    ],
+    "sizes": "",
+    "source": "01-yellow.jpg",
+    "sources": [
+      "01-yellow.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-16",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Tie-dye chiffon draped maxi dress",
+    "note": "Lightweight chiffon maxi with a gathered round neck, billowing long sleeves and a soft draped bubble skirt in a blurred tie-dye pattern. Colours: green, mustard/brown, orange/brown.",
+    "image": "photos/2026-11-29/CO-1129-16-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-16-01.webp",
+      "photos/2026-11-29/CO-1129-16-02.webp",
+      "photos/2026-11-29/CO-1129-16-03.webp"
+    ],
+    "colors": [
+      "green",
+      "mustard/brown",
+      "orange/brown"
+    ],
+    "sizes": "",
+    "source": "01-green.jpg",
+    "sources": [
+      "01-green.jpg",
+      "02-yellow.jpg",
+      "03-orange.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-17",
+    "date": "2026-11-29",
+    "category": "Sets",
+    "title": "Shirred chiffon funnel-neck blouse and fringe mini skirt set",
+    "note": "Sheer chiffon blouse with a soft funnel neck, rows of shirring across the yoke and voluminous balloon sleeves, paired with a high-waist mini skirt covered in tiers of looped suede-look fringe. Colours: hot pink, royal blue, khaki, emerald green.",
+    "image": "photos/2026-11-29/CO-1129-17-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-17-01.webp",
+      "photos/2026-11-29/CO-1129-17-02.webp",
+      "photos/2026-11-29/CO-1129-17-03.webp",
+      "photos/2026-11-29/CO-1129-17-04.webp"
+    ],
+    "colors": [
+      "hot pink",
+      "royal blue",
+      "khaki",
+      "emerald green"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg",
+      "02-blue.jpg",
+      "03-khaki.jpg",
+      "04-green.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-18",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Watercolour organza bow-neck balloon-sleeve dress",
+    "note": "Sheer organza dress in a red watercolour floral print with a long bow tie at the neck, billowing balloon sleeves, an elasticated waist and a layered ruffle skirt. Colours: red/purple print.",
+    "image": "photos/2026-11-29/CO-1129-18.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-18.webp"
+    ],
+    "colors": [
+      "red/purple print"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-19",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Iridescent organza halter cascade-ruffle maxi dress",
+    "note": "Shimmering organza halter-neck gown with a tiered cape-like ruffle bodice and layered asymmetric handkerchief tiers down the skirt. Colours: lime, champagne.",
+    "image": "photos/2026-11-29/CO-1129-19-01.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-19-01.webp",
+      "photos/2026-11-29/CO-1129-19-02.webp"
+    ],
+    "colors": [
+      "lime",
+      "champagne"
+    ],
+    "sizes": "",
+    "source": "01-lime.jpg",
+    "sources": [
+      "01-lime.jpg",
+      "02-champagne.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-20",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Gathered mesh maxi dress with jewelled knot",
+    "note": "Sleeveless round-neck maxi in soft stretch mesh, gathered into a twisted front knot at the waist with a silver jewelled clasp, falling to a flowing floor-length skirt. Colours: black.",
+    "image": "photos/2026-11-29/CO-1129-20.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-20.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-21",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Feather-trim chiffon cape mini dress",
+    "note": "Satin slip mini dress layered under a sheer chiffon cape with a collar, finished with fluffy ostrich-feather trim at the hem and cuffs. Colours: burgundy.",
+    "image": "photos/2026-11-29/CO-1129-21.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-21.webp"
+    ],
+    "colors": [
+      "burgundy"
+    ],
+    "sizes": "",
+    "source": "01-burgundy.jpg",
+    "sources": [
+      "01-burgundy.jpg"
+    ]
+  },
+  {
+    "code": "CO-1129-22",
+    "date": "2026-11-29",
+    "category": "Dresses",
+    "title": "Patchwork paisley and lace bell-sleeve maxi dress",
+    "note": "Bohemian maxi pieced from paisley-print panels and ivory lace inserts, with flared lace bell sleeves and a full godet skirt. Colours: ivory/rust multicolour.",
+    "image": "photos/2026-11-29/CO-1129-22.webp",
+    "images": [
+      "photos/2026-11-29/CO-1129-22.webp"
+    ],
+    "colors": [
+      "ivory/rust multicolour"
+    ],
+    "sizes": "",
+    "source": "01-multi.jpg",
+    "sources": [
+      "01-multi.jpg"
+    ]
+  },
+  {
     "code": "CO-1128-01",
     "date": "2026-11-28",
     "category": "Tops",
