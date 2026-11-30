@@ -1,5 +1,428 @@
 [
   {
+    "code": "CO-1130-01",
+    "date": "2026-11-30",
+    "category": "Sets",
+    "title": "Sequin pearl vest and tiered ruffle maxi skirt set",
+    "note": "Sleeveless V-neck vest covered in ivory sequins and pearls, worn over a sheer mesh maxi skirt with rows of pleated ruffle tiers and scattered pearls. Colours: ivory.",
+    "image": "photos/2026-11-30/CO-1130-01.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-01.webp"
+    ],
+    "colors": [
+      "ivory"
+    ],
+    "sizes": "",
+    "source": "01-ivory.jpg",
+    "sources": [
+      "01-ivory.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-02",
+    "date": "2026-11-30",
+    "category": "Sets",
+    "title": "Poplin shirt and side-tie peplum mini skirt set",
+    "note": "Crisp cotton poplin shirt with a concealed placket and puff shoulders, paired with a gathered mini skirt finished with bow ties at both hips. Colours: lilac.",
+    "image": "photos/2026-11-30/CO-1130-02.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-02.webp"
+    ],
+    "colors": [
+      "lilac"
+    ],
+    "sizes": "",
+    "source": "01-lilac.jpg",
+    "sources": [
+      "01-lilac.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-03",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Cowl-neck flutter-sleeve maxi dress",
+    "note": "Relaxed cotton maxi dress with a soft draped cowl neck, wide flutter cap sleeves, pleated front and seamed tiers to the floor. Colours: lime, cream, pink (shown with a pearl chain belt).",
+    "image": "photos/2026-11-30/CO-1130-03-01.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-03-01.webp",
+      "photos/2026-11-30/CO-1130-03-02.webp",
+      "photos/2026-11-30/CO-1130-03-03.webp"
+    ],
+    "colors": [
+      "lime",
+      "cream",
+      "pink"
+    ],
+    "sizes": "",
+    "source": "01-lime.jpg",
+    "sources": [
+      "01-lime.jpg",
+      "02-cream.jpg",
+      "03-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-04",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Cascade-ruffle front poplin shirt",
+    "note": "Oversized collared shirt with a dramatic cascading ruffle down the front and long sleeves; the taupe photo is styled with a matching elastic-waist midi skirt. Colours: red, taupe.",
+    "image": "photos/2026-11-30/CO-1130-04-01.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-04-01.webp",
+      "photos/2026-11-30/CO-1130-04-02.webp"
+    ],
+    "colors": [
+      "red",
+      "taupe"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg",
+      "02-taupe.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-05",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Beaded-fringe V-neck crinkle shirt",
+    "note": "Loose crinkle-texture shirt with a pointed collar and a deep V-neck edged in long tonal bugle-bead fringe. Colours: red, black, dark green.",
+    "image": "photos/2026-11-30/CO-1130-05-01.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-05-01.webp",
+      "photos/2026-11-30/CO-1130-05-02.webp",
+      "photos/2026-11-30/CO-1130-05-03.webp"
+    ],
+    "colors": [
+      "red",
+      "black",
+      "dark green"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg",
+      "02-black.jpg",
+      "03-green.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-06",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Oversized shirt with ruched hem",
+    "note": "Drop-shoulder poplin shirt with black buttons, wide sleeves and a gathered, layered hem. Colours: white.",
+    "image": "photos/2026-11-30/CO-1130-06.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-06.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-07",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Pin-tuck peplum shirt",
+    "note": "Fitted poplin shirt with black buttons, horizontal pin-tucks across the waist and flared ruffle sides with a drawstring hem. Colours: white.",
+    "image": "photos/2026-11-30/CO-1130-07.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-07.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-08",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Ruched drawstring V-neck blouse",
+    "note": "Poplin blouse with a twisted V-neck, balloon sleeves and two ruched drawstring channels down the front. Colours: white.",
+    "image": "photos/2026-11-30/CO-1130-08.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-08.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-09",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Drawstring-ruched cropped shirt",
+    "note": "Boxy poplin shirt with black buttons, batwing sleeves and ruched drawstring seams down the front. Colours: white.",
+    "image": "photos/2026-11-30/CO-1130-09.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-09.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-10",
+    "date": "2026-11-30",
+    "category": "Tops",
+    "title": "Curved drawstring smock shirt",
+    "note": "Oversized collared poplin smock with a curved ruched drawstring yoke and black toggle cords at the cuffs and hem. Colours: white.",
+    "image": "photos/2026-11-30/CO-1130-10.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-10.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-11",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Curved-seam long-sleeve jersey dress",
+    "note": "Relaxed thick jersey dress with a round neck, long sleeves and curved panel seams into a cocoon high-low hem. Colours: black.",
+    "image": "photos/2026-11-30/CO-1130-11.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-11.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-12",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Curved-seam sleeveless jersey dress",
+    "note": "Sleeveless version of the cocoon jersey dress with dropped armholes and curved panel seams. Colours: black.",
+    "image": "photos/2026-11-30/CO-1130-12.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-12.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-13",
+    "date": "2026-11-30",
+    "category": "Sets",
+    "title": "Cowl-neck jersey cardigan and maxi skirt set",
+    "note": "Layered jersey set with a cowl-neck top, an oversized open cardigan with deep pockets and a long draped skirt. Colours: charcoal grey.",
+    "image": "photos/2026-11-30/CO-1130-13.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-13.webp"
+    ],
+    "colors": [
+      "charcoal grey"
+    ],
+    "sizes": "",
+    "source": "01-grey.jpg",
+    "sources": [
+      "01-grey.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-14",
+    "date": "2026-11-30",
+    "category": "Outerwear",
+    "title": "Oversized textured knit longline coat",
+    "note": "Slubby woven longline coat with wide notch lapels, dropped shoulders and large patch pockets. Colours: black.",
+    "image": "photos/2026-11-30/CO-1130-14.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-14.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-15",
+    "date": "2026-11-30",
+    "category": "Outerwear",
+    "title": "Hooded fringe wool-blend coat",
+    "note": "Oversized hooded coat in soft wool-blend with suede-look fringe across the chest, big patch pockets and a curved hem. Colours: charcoal grey.",
+    "image": "photos/2026-11-30/CO-1130-15.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-15.webp"
+    ],
+    "colors": [
+      "charcoal grey"
+    ],
+    "sizes": "",
+    "source": "01-grey.jpg",
+    "sources": [
+      "01-grey.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-16",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Satin abaya kaftan with rhinestone collar and feather cuffs",
+    "note": "Flowing satin batwing abaya with a high neck, a crystal-embellished collar and front trims, and fluffy feather-trimmed cuffs. Colours: silver grey, mauve, dusty pink, magenta with teal trim.",
+    "image": "photos/2026-11-30/CO-1130-16-01.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-16-01.webp",
+      "photos/2026-11-30/CO-1130-16-02.webp",
+      "photos/2026-11-30/CO-1130-16-03.webp",
+      "photos/2026-11-30/CO-1130-16-04.webp"
+    ],
+    "colors": [
+      "silver grey",
+      "mauve",
+      "dusty pink",
+      "magenta with teal trim"
+    ],
+    "sizes": "",
+    "source": "01-grey.jpg",
+    "sources": [
+      "01-grey.jpg",
+      "02-mauve.jpg",
+      "03-pink.jpg",
+      "04-magenta.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-17",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Cascading-ruffle chiffon halter maxi dress",
+    "note": "Sleeveless high-neck chiffon maxi with layered waterfall ruffles across the bodice and soft tiered ruffles down the skirt. Colours: cream.",
+    "image": "photos/2026-11-30/CO-1130-17.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-17.webp"
+    ],
+    "colors": [
+      "cream"
+    ],
+    "sizes": "",
+    "source": "01-cream.jpg",
+    "sources": [
+      "01-cream.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-18",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Colour-block cape-sleeve pleated maxi dress",
+    "note": "Pleated chiffon V-neck maxi with striped brown and navy trim, a cinched waist and sheer navy cape sleeves over flared white sleeves, with navy and rust side panels. Colours: ivory with navy and rust.",
+    "image": "photos/2026-11-30/CO-1130-18.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-18.webp"
+    ],
+    "colors": [
+      "ivory with navy and rust"
+    ],
+    "sizes": "",
+    "source": "01-ivory.jpg",
+    "sources": [
+      "01-ivory.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-19",
+    "date": "2026-11-30",
+    "category": "Sets",
+    "title": "Printed embellished blouse and maxi skirt set",
+    "note": "Silky tropical scenic-print blouse with a beaded and sequinned V-neck trim and balloon sleeves, paired with a matching maxi skirt. Colours: pink multicolour print.",
+    "image": "photos/2026-11-30/CO-1130-19.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-19.webp"
+    ],
+    "colors": [
+      "pink multicolour print"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-20",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Printed embellished kaftan maxi dress",
+    "note": "Silky scenic floral-print kaftan dress with a beaded V-neckline, tie front and billowing sleeves. Colours: blue multicolour print.",
+    "image": "photos/2026-11-30/CO-1130-20.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-20.webp"
+    ],
+    "colors": [
+      "blue multicolour print"
+    ],
+    "sizes": "",
+    "source": "01-blue.jpg",
+    "sources": [
+      "01-blue.jpg"
+    ]
+  },
+  {
+    "code": "CO-1130-21",
+    "date": "2026-11-30",
+    "category": "Dresses",
+    "title": "Striped rib-knit sleeveless fit-and-flare dress",
+    "note": "Sleeveless knit midi with a contrast round neck, vertical stripes and a flared godet skirt with graphic stripes. Colours: white with black stripes.",
+    "image": "photos/2026-11-30/CO-1130-21.webp",
+    "images": [
+      "photos/2026-11-30/CO-1130-21.webp"
+    ],
+    "colors": [
+      "white with black stripes"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
     "code": "CO-1129-01",
     "date": "2026-11-29",
     "category": "Sets",
