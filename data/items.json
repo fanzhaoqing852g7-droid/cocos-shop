@@ -176,6 +176,112 @@
     ]
   },
   {
+    "code": "CO-1201-10",
+    "date": "2026-12-01",
+    "category": "Dresses",
+    "title": "Colour-Block Striped Kaftan",
+    "note": "Loose V-neck kaftan with a tie neck and wide short sleeves, made of two contrast striped panels, with a fringed patch pocket. Colours: yellow/green, blue/yellow, blue/teal, red/purple.",
+    "image": "photos/2026-12-01/CO-1201-10-01.webp",
+    "images": [
+      "photos/2026-12-01/CO-1201-10-01.webp",
+      "photos/2026-12-01/CO-1201-10-02.webp",
+      "photos/2026-12-01/CO-1201-10-03.webp",
+      "photos/2026-12-01/CO-1201-10-04.webp"
+    ],
+    "colors": [
+      "yellow/green",
+      "blue/yellow",
+      "blue/teal",
+      "red/purple"
+    ],
+    "sizes": "",
+    "source": "01-yellow-green.jpg",
+    "sources": [
+      "01-yellow-green.jpg",
+      "02-blue-yellow.jpg",
+      "03-blue-teal.jpg",
+      "04-red-purple.jpg"
+    ]
+  },
+  {
+    "code": "CO-1201-11",
+    "date": "2026-12-01",
+    "category": "Dresses",
+    "title": "Shirt Dress with Striped Tie Detail",
+    "note": "Oversized short-sleeve collared shirt dress with a contrast striped tie down the placket, striped shoulder yokes and striped pocket trims. Colours: orange.",
+    "image": "photos/2026-12-01/CO-1201-11.webp",
+    "images": [
+      "photos/2026-12-01/CO-1201-11.webp"
+    ],
+    "colors": [
+      "orange"
+    ],
+    "sizes": "",
+    "source": "01-orange.jpg",
+    "sources": [
+      "01-orange.jpg"
+    ]
+  },
+  {
+    "code": "CO-1201-12",
+    "date": "2026-12-01",
+    "category": "Tops",
+    "title": "Rosette-Hem Cape-Sleeve Shirt",
+    "note": "Pintucked stand-collar button-front shirt with cape-style batwing sleeves, elasticated cuffs, and a scalloped hem with sculpted 3D rosettes. Colours: red.",
+    "image": "photos/2026-12-01/CO-1201-12.webp",
+    "images": [
+      "photos/2026-12-01/CO-1201-12.webp"
+    ],
+    "colors": [
+      "red"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg"
+    ]
+  },
+  {
+    "code": "CO-1201-13",
+    "date": "2026-12-01",
+    "category": "Dresses",
+    "title": "Floral Lace Maxi Dress with Neck Scarf",
+    "note": "Long-sleeve floral lace maxi dress with an attached neck-tie scarf, ruffle cuffs, a draped open back and a layered high-low hem. Colours: beige.",
+    "image": "photos/2026-12-01/CO-1201-13-01.webp",
+    "images": [
+      "photos/2026-12-01/CO-1201-13-01.webp",
+      "photos/2026-12-01/CO-1201-13-02.webp"
+    ],
+    "colors": [
+      "beige"
+    ],
+    "sizes": "",
+    "source": "01-lace-front.jpg",
+    "sources": [
+      "01-lace-front.jpg",
+      "02-lace-back.jpg"
+    ]
+  },
+  {
+    "code": "CO-1201-14",
+    "date": "2026-12-01",
+    "category": "Dresses",
+    "title": "Printed Chiffon Cape-Sleeve Maxi Dress",
+    "note": "Round-neck chiffon maxi dress with a botanical garden print, handkerchief cape sleeves and a gathered waist. Colours: pink print.",
+    "image": "photos/2026-12-01/CO-1201-14.webp",
+    "images": [
+      "photos/2026-12-01/CO-1201-14.webp"
+    ],
+    "colors": [
+      "pink print"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg"
+    ]
+  },
+  {
     "code": "CO-1130-01",
     "date": "2026-11-30",
     "category": "Sets",
