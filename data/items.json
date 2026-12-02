@@ -47,6 +47,102 @@
     ]
   },
   {
+    "code": "CO-1202-03",
+    "date": "2026-12-02",
+    "category": "Dresses",
+    "title": "Gold S-Buckle Batwing Maxi Dress",
+    "note": "Black jersey wrap-front maxi with dramatic batwing sleeves, deep V-neck and a sculptural gold S-shaped waist buckle. Colours: black.",
+    "image": "photos/2026-12-02/CO-1202-03.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-03.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-c.jpg",
+    "sources": [
+      "01-c.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-04",
+    "date": "2026-12-02",
+    "category": "Dresses",
+    "title": "Flocked Lace Velvet Mermaid Gown",
+    "note": "Sheer flocked damask lace bodice with long flared sleeves and square neck, fitted black velvet mermaid skirt. Colours: black/grey-blue.",
+    "image": "photos/2026-12-02/CO-1202-04.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-04.webp"
+    ],
+    "colors": [
+      "black/grey-blue"
+    ],
+    "sizes": "",
+    "source": "01-d.jpg",
+    "sources": [
+      "01-d.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-05",
+    "date": "2026-12-02",
+    "category": "Dresses",
+    "title": "Velvet Gold Ring Batwing Maxi Dress",
+    "note": "Black velvet V-neck maxi with batwing sleeves gathered through a double gold ring at the waist. Colours: black.",
+    "image": "photos/2026-12-02/CO-1202-05.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-05.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-e.jpg",
+    "sources": [
+      "01-e.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-06",
+    "date": "2026-12-02",
+    "category": "Skirts",
+    "title": "Contrast Trim Button Midi Skirt",
+    "note": "Khaki elastic-waist A-line midi with curved black contrast trim, snap-button details and patch pockets. Colours: khaki/black.",
+    "image": "photos/2026-12-02/CO-1202-06.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-06.webp"
+    ],
+    "colors": [
+      "khaki/black"
+    ],
+    "sizes": "",
+    "source": "01-f.jpg",
+    "sources": [
+      "01-f.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-07",
+    "date": "2026-12-02",
+    "category": "Skirts",
+    "title": "Ruched Bubble Midi Skirt",
+    "note": "Elastic-waist midi skirt with deep gathered ruching across the hem for a sculptural bubble shape. Colours: dark olive, khaki.",
+    "image": "photos/2026-12-02/CO-1202-07.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-07.webp"
+    ],
+    "colors": [
+      "dark olive",
+      "khaki"
+    ],
+    "sizes": "",
+    "source": "01-g.jpg",
+    "sources": [
+      "01-g.jpg"
+    ]
+  },
+  {
     "code": "CO-1201-01",
     "date": "2026-12-01",
     "category": "Dresses",
