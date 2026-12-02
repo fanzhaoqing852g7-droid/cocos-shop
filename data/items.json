@@ -1,5 +1,52 @@
 [
   {
+    "code": "CO-1202-01",
+    "date": "2026-12-02",
+    "category": "Tops",
+    "title": "Striped Open-Back Tie Top",
+    "note": "Relaxed drop-shoulder striped knit tee with a layered cape back that opens to a bow tie, ribbed crew neck. Colours: green/white, pink/white, blue/sky blue.",
+    "image": "photos/2026-12-02/CO-1202-01-01.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-01-01.webp",
+      "photos/2026-12-02/CO-1202-01-02.webp",
+      "photos/2026-12-02/CO-1202-01-03.webp",
+      "photos/2026-12-02/CO-1202-01-04.webp"
+    ],
+    "colors": [
+      "green/white",
+      "pink/white",
+      "blue/sky blue"
+    ],
+    "sizes": "",
+    "source": "01-blue-front.jpg",
+    "sources": [
+      "01-blue-front.jpg",
+      "02-blue-back.jpg",
+      "03-green-back.jpg",
+      "04-pink-back.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-02",
+    "date": "2026-12-02",
+    "category": "Skirts",
+    "title": "Cascading Ruffle Maxi Skirt",
+    "note": "Flowing chiffon maxi skirt covered in cascading ruffles with an elastic waist. Colours: mocha brown, black.",
+    "image": "photos/2026-12-02/CO-1202-02.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-02.webp"
+    ],
+    "colors": [
+      "mocha brown",
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-ruffle.jpg",
+    "sources": [
+      "01-ruffle.jpg"
+    ]
+  },
+  {
     "code": "CO-1201-01",
     "date": "2026-12-01",
     "category": "Dresses",
