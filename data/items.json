@@ -143,6 +143,112 @@
     ]
   },
   {
+    "code": "CO-1202-08",
+    "date": "2026-12-02",
+    "category": "Skirts",
+    "title": "Sequin Mosaic Midi Skirt",
+    "note": "Elastic-waist midi skirt on soft mesh, covered in an all-over mosaic of sequin trim lines for a glam party look. Colours: Wine Red, Black, Gold/Nude.",
+    "image": "photos/2026-12-02/CO-1202-08-01.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-08-01.webp",
+      "photos/2026-12-02/CO-1202-08-02.webp",
+      "photos/2026-12-02/CO-1202-08-03.webp"
+    ],
+    "colors": [
+      "wine red",
+      "black",
+      "gold/nude"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg",
+      "02-black.jpg",
+      "03-gold.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-09",
+    "date": "2026-12-02",
+    "category": "Tops",
+    "title": "3D Petal Hem Batwing Top",
+    "note": "Relaxed crew-neck batwing top in soft jersey with a sculpted 3D petal appliqué hem. Colours: Red, Black, Taupe.",
+    "image": "photos/2026-12-02/CO-1202-09-01.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-09-01.webp",
+      "photos/2026-12-02/CO-1202-09-02.webp",
+      "photos/2026-12-02/CO-1202-09-03.webp"
+    ],
+    "colors": [
+      "red",
+      "black",
+      "taupe"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg",
+      "02-black.jpg",
+      "03-taupe.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-10",
+    "date": "2026-12-02",
+    "category": "Tops",
+    "title": "Cable Knit Contrast Collar Polo",
+    "note": "Short-sleeve cable-knit polo with a contrast tipped collar, placket and cuffs. Colours: Navy/Red, White/Navy, Yellow/Blue, Grey/Navy.",
+    "image": "photos/2026-12-02/CO-1202-10-01.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-10-01.webp",
+      "photos/2026-12-02/CO-1202-10-02.webp",
+      "photos/2026-12-02/CO-1202-10-03.webp",
+      "photos/2026-12-02/CO-1202-10-04.webp"
+    ],
+    "colors": [
+      "navy/red",
+      "white/navy",
+      "yellow/blue",
+      "grey/navy"
+    ],
+    "sizes": "",
+    "source": "01-navy.jpg",
+    "sources": [
+      "01-navy.jpg",
+      "02-white.jpg",
+      "03-yellow.jpg",
+      "04-grey.jpg"
+    ]
+  },
+  {
+    "code": "CO-1202-11",
+    "date": "2026-12-02",
+    "category": "Tops",
+    "title": "Striped Knit Polo Top",
+    "note": "Lightweight short-sleeve knit polo with bold double stripes and ribbed hem. Colours: Pink/Burgundy, Yellow/Brown, White/Blue, Navy/Brown.",
+    "image": "photos/2026-12-02/CO-1202-11-01.webp",
+    "images": [
+      "photos/2026-12-02/CO-1202-11-01.webp",
+      "photos/2026-12-02/CO-1202-11-02.webp",
+      "photos/2026-12-02/CO-1202-11-03.webp",
+      "photos/2026-12-02/CO-1202-11-04.webp"
+    ],
+    "colors": [
+      "pink/burgundy",
+      "yellow/brown",
+      "white/blue",
+      "navy/brown"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg",
+      "02-yellow.jpg",
+      "03-white.jpg",
+      "04-navy.jpg"
+    ]
+  },
+  {
     "code": "CO-1201-01",
     "date": "2026-12-01",
     "category": "Dresses",
