@@ -1,5 +1,49 @@
 [
   {
+    "code": "CO-1204-01",
+    "date": "2026-12-04",
+    "category": "Dresses",
+    "title": "Tie-Neck Smocked Pleated Maxi Dress",
+    "note": "Lightweight printed maxi with a self-tie neck, blouson sleeves, smocked waist and a pleated skirt with a cascading ruffle overlay. Colours: Turquoise/Lime Feather, Rust/Teal Swirl, Red Streak.",
+    "image": "photos/2026-12-04/CO-1204-01-01.webp",
+    "images": [
+      "photos/2026-12-04/CO-1204-01-01.webp",
+      "photos/2026-12-04/CO-1204-01-02.webp",
+      "photos/2026-12-04/CO-1204-01-03.webp"
+    ],
+    "colors": [
+      "turquoise/lime feather",
+      "rust/teal swirl",
+      "red streak"
+    ],
+    "sizes": "",
+    "source": "01-feather.jpg",
+    "sources": [
+      "01-feather.jpg",
+      "02-swirl.jpg",
+      "03-streak.jpg"
+    ]
+  },
+  {
+    "code": "CO-1204-02",
+    "date": "2026-12-04",
+    "category": "Dresses",
+    "title": "Floral Lace Tassel-Tie Maxi Dress",
+    "note": "Mustard floral lace maxi with sheer sleeves, a back waist tie finished with tassels and a softly draped skirt. Colours: Mustard Gold.",
+    "image": "photos/2026-12-04/CO-1204-02.webp",
+    "images": [
+      "photos/2026-12-04/CO-1204-02.webp"
+    ],
+    "colors": [
+      "mustard gold"
+    ],
+    "sizes": "",
+    "source": "01-mustard.jpg",
+    "sources": [
+      "01-mustard.jpg"
+    ]
+  },
+  {
     "code": "CO-1202-01",
     "date": "2026-12-02",
     "category": "Tops",
