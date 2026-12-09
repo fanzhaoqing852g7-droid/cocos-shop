@@ -1,5 +1,53 @@
 [
   {
+    "code": "CO-1210-01",
+    "date": "2026-12-10",
+    "category": "Jackets",
+    "title": "Ruched Tiered Stand-Collar Zip Jacket",
+    "note": "Lightweight bomber with tiered shirring and a balloon hem, elastic cuffs. Colours: Khaki, Stone Grey.",
+    "image": "photos/2026-12-10/CO-1210-01-01.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-01-01.webp",
+      "photos/2026-12-10/CO-1210-01-02.webp",
+      "photos/2026-12-10/CO-1210-01-03.webp"
+    ],
+    "colors": [
+      "khaki",
+      "stone grey"
+    ],
+    "sizes": "",
+    "source": "01-khaki-front.jpg",
+    "sources": [
+      "01-khaki-front.jpg",
+      "02-khaki-back.jpg",
+      "03-stone.jpg"
+    ]
+  },
+  {
+    "code": "CO-1210-02",
+    "date": "2026-12-10",
+    "category": "Jackets",
+    "title": "Drawstring Ruched Crop Zip Jacket",
+    "note": "Stand-collar cropped jacket with adjustable drawstring ruching on body and sleeves. Colours: Red, Sky Blue.",
+    "image": "photos/2026-12-10/CO-1210-02-01.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-02-01.webp",
+      "photos/2026-12-10/CO-1210-02-02.webp",
+      "photos/2026-12-10/CO-1210-02-03.webp"
+    ],
+    "colors": [
+      "red",
+      "sky blue"
+    ],
+    "sizes": "",
+    "source": "01-red-front.jpg",
+    "sources": [
+      "01-red-front.jpg",
+      "02-red-back.jpg",
+      "03-blue.jpg"
+    ]
+  },
+  {
     "code": "CO-1209-01",
     "date": "2026-12-09",
     "category": "Sets",
