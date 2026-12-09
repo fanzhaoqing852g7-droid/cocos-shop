@@ -1,5 +1,188 @@
 [
   {
+    "code": "CO-1209-01",
+    "date": "2026-12-09",
+    "category": "Sets",
+    "title": "Floral Print Lace-Up Blouse & Maxi Skirt Set",
+    "note": "Tropical floral print, embroidered V-neck trim with lace-up front, balloon sleeves, matching flowing maxi skirt. Colours: Golden Yellow.",
+    "image": "photos/2026-12-09/CO-1209-01.webp",
+    "images": [
+      "photos/2026-12-09/CO-1209-01.webp"
+    ],
+    "colors": [
+      "golden yellow"
+    ],
+    "sizes": "",
+    "source": "01-floral.jpg",
+    "sources": [
+      "01-floral.jpg"
+    ]
+  },
+  {
+    "code": "CO-1209-02",
+    "date": "2026-12-09",
+    "category": "Dresses",
+    "title": "Patchwork Print Tiered Maxi Dress",
+    "note": "Mixed boho prints, beaded V-neck with tassel tie, balloon sleeves and a tiered ruffle skirt. Colours: Pink Multi.",
+    "image": "photos/2026-12-09/CO-1209-02.webp",
+    "images": [
+      "photos/2026-12-09/CO-1209-02.webp"
+    ],
+    "colors": [
+      "pink multi"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1209-03",
+    "date": "2026-12-09",
+    "category": "Sets",
+    "title": "Crystal Neck Tassel Skirt Set",
+    "note": "Puff-sleeve top with crystal-embellished neckline and a pencil skirt covered in tassels. Colours: Gold.",
+    "image": "photos/2026-12-09/CO-1209-03.webp",
+    "images": [
+      "photos/2026-12-09/CO-1209-03.webp"
+    ],
+    "colors": [
+      "gold"
+    ],
+    "sizes": "",
+    "source": "01-gold.jpg",
+    "sources": [
+      "01-gold.jpg"
+    ]
+  },
+  {
+    "code": "CO-1209-04",
+    "date": "2026-12-09",
+    "category": "Sets",
+    "title": "Swirl Print Satin Shirt & Wide-Leg Pants Set",
+    "note": "Bold swirl print satin shirt with matching wide-leg trousers. Colours: Black/Red/Yellow.",
+    "image": "photos/2026-12-09/CO-1209-04.webp",
+    "images": [
+      "photos/2026-12-09/CO-1209-04.webp"
+    ],
+    "colors": [
+      "black/red/yellow"
+    ],
+    "sizes": "",
+    "source": "01-flame.jpg",
+    "sources": [
+      "01-flame.jpg"
+    ]
+  },
+  {
+    "code": "CO-1209-05",
+    "date": "2026-12-09",
+    "category": "Dresses",
+    "title": "Ruched Tie-Neck Cape Maxi Dress",
+    "note": "Ruched tie-neck, cape-style draped sleeves and a flowing full-length skirt. Colours: Olive Green.",
+    "image": "photos/2026-12-09/CO-1209-05.webp",
+    "images": [
+      "photos/2026-12-09/CO-1209-05.webp"
+    ],
+    "colors": [
+      "olive green"
+    ],
+    "sizes": "",
+    "source": "01-olive.jpg",
+    "sources": [
+      "01-olive.jpg"
+    ]
+  },
+  {
+    "code": "CO-1205-01",
+    "date": "2026-12-05",
+    "category": "Dresses",
+    "title": "Satin V-Neck Batwing Pocket Kaftan",
+    "note": "Fluid satin, V-neck, wide batwing sleeves and draped side pockets; relaxed full-length fit. Colours: Purple, Emerald Green, Hot Pink.",
+    "image": "photos/2026-12-05/CO-1205-01-01.webp",
+    "images": [
+      "photos/2026-12-05/CO-1205-01-01.webp",
+      "photos/2026-12-05/CO-1205-01-02.webp",
+      "photos/2026-12-05/CO-1205-01-03.webp"
+    ],
+    "colors": [
+      "purple",
+      "emerald green",
+      "hot pink"
+    ],
+    "sizes": "",
+    "source": "01-purple.jpg",
+    "sources": [
+      "01-purple.jpg",
+      "02-green.jpg",
+      "03-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1205-02",
+    "date": "2026-12-05",
+    "category": "Tops",
+    "title": "Stand-Collar Rosette Hem Shirt",
+    "note": "Pleated stand collar, batwing raglan sleeves with elastic cuffs and 3D rosette appliqués on the curved hem. Colours: Pink, Yellow.",
+    "image": "photos/2026-12-05/CO-1205-02-01.webp",
+    "images": [
+      "photos/2026-12-05/CO-1205-02-01.webp",
+      "photos/2026-12-05/CO-1205-02-02.webp"
+    ],
+    "colors": [
+      "pink",
+      "yellow"
+    ],
+    "sizes": "",
+    "source": "01-pink.jpg",
+    "sources": [
+      "01-pink.jpg",
+      "02-yellow.jpg"
+    ]
+  },
+  {
+    "code": "CO-1205-03",
+    "date": "2026-12-05",
+    "category": "Dresses",
+    "title": "Feather-Trim Cowl Kaftan",
+    "note": "Satin batwing kaftan with a soft cowl neck and fluffy feather trim along the sleeves and hem. Colours: Rust, Bright Blue.",
+    "image": "photos/2026-12-05/CO-1205-03-01.webp",
+    "images": [
+      "photos/2026-12-05/CO-1205-03-01.webp",
+      "photos/2026-12-05/CO-1205-03-02.webp"
+    ],
+    "colors": [
+      "rust",
+      "bright blue"
+    ],
+    "sizes": "",
+    "source": "01-rust.jpg",
+    "sources": [
+      "01-rust.jpg",
+      "02-blue.jpg"
+    ]
+  },
+  {
+    "code": "CO-1205-04",
+    "date": "2026-12-05",
+    "category": "Dresses",
+    "title": "Leopard Cowl-Neck Kaftan",
+    "note": "Leopard-print satin kaftan with a cowl neck and loose batwing silhouette. Colours: Leopard.",
+    "image": "photos/2026-12-05/CO-1205-04.webp",
+    "images": [
+      "photos/2026-12-05/CO-1205-04.webp"
+    ],
+    "colors": [
+      "leopard"
+    ],
+    "sizes": "",
+    "source": "01-leopard.jpg",
+    "sources": [
+      "01-leopard.jpg"
+    ]
+  },
+  {
     "code": "CO-1204-01",
     "date": "2026-12-04",
     "category": "Dresses",
