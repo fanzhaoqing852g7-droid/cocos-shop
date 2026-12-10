@@ -419,10 +419,12 @@ async function init() {
         sizes: item.sizes ? String(item.sizes).trim() : "",
         image: images[0],
         images,
+        lead: Number(item.lead) || 0,
       };
     })
     .sort((a, b) => {
       if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      if ((b.lead || 0) !== (a.lead || 0)) return (b.lead || 0) - (a.lead || 0);
       return codeNumber(a.code) - codeNumber(b.code);
     });
 

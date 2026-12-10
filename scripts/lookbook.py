@@ -49,6 +49,7 @@ def _code_key(item: dict) -> tuple:
 def save_items(items: list[dict]) -> None:
     DATA.mkdir(parents=True, exist_ok=True)
     ordered = sorted(items, key=_code_key)
+    ordered.sort(key=lambda item: int(item.get("lead") or 0), reverse=True)
     ordered.sort(key=lambda item: str(item.get("date", "")), reverse=True)
     ITEMS_PATH.write_text(
         json.dumps(ordered, indent=2, ensure_ascii=False) + "\n",

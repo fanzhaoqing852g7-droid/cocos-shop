@@ -1,5 +1,155 @@
 [
   {
+    "code": "CO-1210-03",
+    "date": "2026-12-10",
+    "category": "Skirts",
+    "title": "3D Flower Pleated Maxi Skirt",
+    "note": "Pleated chiffon maxi with an elastic waist and a 3D fabric flower. Colours: Camel, Black, Cream, Orange.",
+    "image": "photos/2026-12-10/CO-1210-03-01.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-03-01.webp",
+      "photos/2026-12-10/CO-1210-03-02.webp",
+      "photos/2026-12-10/CO-1210-03-03.webp",
+      "photos/2026-12-10/CO-1210-03-04.webp"
+    ],
+    "colors": [
+      "camel",
+      "black",
+      "cream",
+      "orange"
+    ],
+    "sizes": "",
+    "source": "01-camel.jpg",
+    "sources": [
+      "01-camel.jpg",
+      "02-black.jpg",
+      "03-cream.jpg",
+      "04-orange.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-04",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Velvet Crossover Ruched Draped Midi Dress",
+    "note": "Long-sleeve velvet dress with a crossover neckline and cascading draped hem. Colours: Red.",
+    "image": "photos/2026-12-10/CO-1210-04.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-04.webp"
+    ],
+    "colors": [
+      "red"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-05",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Halter Neck Ruched Maxi Dress",
+    "note": "Halter neckline with all-over ruching and a tiered hem. Colours: Black.",
+    "image": "photos/2026-12-10/CO-1210-05.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-05.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-black.jpg",
+    "sources": [
+      "01-black.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-06",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Colour-Block Stripe Sleeveless Knit Maxi Dress",
+    "note": "Sleeveless knit maxi with vertical black and cream panels. Colours: Black/Cream.",
+    "image": "photos/2026-12-10/CO-1210-06.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-06.webp"
+    ],
+    "colors": [
+      "black/cream"
+    ],
+    "sizes": "",
+    "source": "01-stripe.jpg",
+    "sources": [
+      "01-stripe.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-07",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Zigzag Knit Polo Collar Maxi Dress",
+    "note": "Sleeveless chevron-stripe knit with a contrast polo collar and a button placket. Colours: Multicolour Blue.",
+    "image": "photos/2026-12-10/CO-1210-07.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-07.webp"
+    ],
+    "colors": [
+      "multicolour blue"
+    ],
+    "sizes": "",
+    "source": "01-zigzag.jpg",
+    "sources": [
+      "01-zigzag.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-08",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Ribbed Crossover V-Neck Knit Maxi Dress",
+    "note": "Long-sleeve fine-rib knit with a wrapped crossover V-neck and a fitted waist. Colours: Burgundy, Silver Grey.",
+    "image": "photos/2026-12-10/CO-1210-08.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-08.webp"
+    ],
+    "colors": [
+      "burgundy",
+      "silver grey"
+    ],
+    "sizes": "",
+    "source": "01-rib.jpg",
+    "sources": [
+      "01-rib.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1210-09",
+    "date": "2026-12-10",
+    "category": "Dresses",
+    "title": "Crochet Lace Sleeveless Slit Maxi Dress",
+    "note": "Sleeveless textured crochet lace over a lining, with a front slit. Colours: Black.",
+    "image": "photos/2026-12-10/CO-1210-09.webp",
+    "images": [
+      "photos/2026-12-10/CO-1210-09.webp"
+    ],
+    "colors": [
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-crochet.jpg",
+    "sources": [
+      "01-crochet.jpg"
+    ],
+    "lead": 1
+  },
+  {
     "code": "CO-1210-01",
     "date": "2026-12-10",
     "category": "Jackets",
