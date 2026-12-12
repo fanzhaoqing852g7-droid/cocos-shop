@@ -1,5 +1,103 @@
 [
   {
+    "code": "CO-1212-01",
+    "date": "2026-12-12",
+    "category": "Tops",
+    "title": "Sheer Double-Pocket Button Shirt",
+    "note": "Sheer long-sleeve shirt with a wide pointed collar and two flap chest pockets. Colours: Lemon, Pale Yellow.",
+    "image": "photos/2026-12-12/CO-1212-01-01.webp",
+    "images": [
+      "photos/2026-12-12/CO-1212-01-01.webp",
+      "photos/2026-12-12/CO-1212-01-02.webp"
+    ],
+    "colors": [
+      "lemon",
+      "pale yellow"
+    ],
+    "sizes": "",
+    "source": "01-lemon.jpg",
+    "sources": [
+      "01-lemon.jpg",
+      "02-pale.jpg"
+    ]
+  },
+  {
+    "code": "CO-1212-02",
+    "date": "2026-12-12",
+    "category": "Tops",
+    "title": "Sheer Layered Panel Oversized Shirt",
+    "note": "Sheer oversized shirt with a pointed collar and diagonal layered panels. Colours: Grey.",
+    "image": "photos/2026-12-12/CO-1212-02.webp",
+    "images": [
+      "photos/2026-12-12/CO-1212-02.webp"
+    ],
+    "colors": [
+      "grey"
+    ],
+    "sizes": "",
+    "source": "01-grey.jpg",
+    "sources": [
+      "01-grey.jpg"
+    ]
+  },
+  {
+    "code": "CO-1212-03",
+    "date": "2026-12-12",
+    "category": "Dresses",
+    "title": "Tweed Ribbon Detail Oversized Shirt Dress",
+    "note": "Textured tweed oversized shirt dress with ribbon tabs and a curved shirttail hem. Colours: Grey.",
+    "image": "photos/2026-12-12/CO-1212-03.webp",
+    "images": [
+      "photos/2026-12-12/CO-1212-03.webp"
+    ],
+    "colors": [
+      "grey"
+    ],
+    "sizes": "",
+    "source": "01-tweed.jpg",
+    "sources": [
+      "01-tweed.jpg"
+    ]
+  },
+  {
+    "code": "CO-1212-04",
+    "date": "2026-12-12",
+    "category": "Dresses",
+    "title": "Band-Collar Oversized Shirt Dress",
+    "note": "Crisp oversized shirt dress with a band collar, contrast buttons and a chest pocket. Colours: White.",
+    "image": "photos/2026-12-12/CO-1212-04.webp",
+    "images": [
+      "photos/2026-12-12/CO-1212-04.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-white.jpg",
+    "sources": [
+      "01-white.jpg"
+    ]
+  },
+  {
+    "code": "CO-1212-05",
+    "date": "2026-12-12",
+    "category": "Tops",
+    "title": "Off-Shoulder Ruffle Tie Blouse",
+    "note": "Off-shoulder blouse with a tie at the back neck, gathered bust and flared bell sleeves. Colours: White.",
+    "image": "photos/2026-12-12/CO-1212-05.webp",
+    "images": [
+      "photos/2026-12-12/CO-1212-05.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "01-blouse.jpg",
+    "sources": [
+      "01-blouse.jpg"
+    ]
+  },
+  {
     "code": "CO-1210-03",
     "date": "2026-12-10",
     "category": "Skirts",
