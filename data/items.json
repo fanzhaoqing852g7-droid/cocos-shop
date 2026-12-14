@@ -1,5 +1,379 @@
 [
   {
+    "code": "CO-1215-15",
+    "date": "2026-12-15",
+    "category": "Tops",
+    "title": "Ruffle Puff Sleeve Peplum Top",
+    "note": "Round-neck top with dramatic layered ruffle puff sleeves and a bubble peplum hem. Colours: Lime.",
+    "image": "photos/2026-12-15/CO-1215-15.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-15.webp"
+    ],
+    "colors": [
+      "lime"
+    ],
+    "sizes": "",
+    "source": "01-lime.jpg",
+    "sources": [
+      "01-lime.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1215-16",
+    "date": "2026-12-15",
+    "category": "Dresses",
+    "title": "Puff Sleeve Square Neck Maxi Dress",
+    "note": "Textured fitted bodice with a square neckline, voluminous puff sleeves, a tie at the back and a full flowing maxi skirt. Colours: Teal, Red, Burgundy, Black.",
+    "image": "photos/2026-12-15/CO-1215-16-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-16-01.webp",
+      "photos/2026-12-15/CO-1215-16-02.webp",
+      "photos/2026-12-15/CO-1215-16-03.webp",
+      "photos/2026-12-15/CO-1215-16-04.webp"
+    ],
+    "colors": [
+      "teal",
+      "red",
+      "burgundy",
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-teal.jpg",
+    "sources": [
+      "01-teal.jpg",
+      "02-red.jpg",
+      "03-burgundy.jpg",
+      "04-black.jpg"
+    ],
+    "lead": 1
+  },
+  {
+    "code": "CO-1215-01",
+    "date": "2026-12-15",
+    "category": "Tops",
+    "title": "Wide Stripe Oversized Knit Top",
+    "note": "Relaxed oversized knit with bold horizontal stripes, a round neck and dropped shoulders. Colours: Pink/Royal Blue, Red/Sky Blue, Black/Cream.",
+    "image": "photos/2026-12-15/CO-1215-01-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-01-01.webp",
+      "photos/2026-12-15/CO-1215-01-02.webp",
+      "photos/2026-12-15/CO-1215-01-03.webp"
+    ],
+    "colors": [
+      "pink/royal blue",
+      "red/sky blue",
+      "black/cream"
+    ],
+    "sizes": "",
+    "source": "01-pink-blue.jpg",
+    "sources": [
+      "01-pink-blue.jpg",
+      "02-red-blue.jpg",
+      "03-black-cream.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-02",
+    "date": "2026-12-15",
+    "category": "Trousers",
+    "title": "Embroidered Wide Culottes",
+    "note": "Elastic-waist wide culottes with small floral embroidery, a front button tab and side pockets. Colours: Khaki, Rust.",
+    "image": "photos/2026-12-15/CO-1215-02-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-02-01.webp",
+      "photos/2026-12-15/CO-1215-02-02.webp"
+    ],
+    "colors": [
+      "khaki",
+      "rust"
+    ],
+    "sizes": "",
+    "source": "01-khaki.jpg",
+    "sources": [
+      "01-khaki.jpg",
+      "02-rust.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-03",
+    "date": "2026-12-15",
+    "category": "Trousers",
+    "title": "Bird Jacquard Wide Trousers",
+    "note": "Satin-look jacquard wide trousers with an elastic waist and an all-over bird and foliage pattern. Colours: Magenta, Taupe Brown, Emerald Green, Cream.",
+    "image": "photos/2026-12-15/CO-1215-03-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-03-01.webp",
+      "photos/2026-12-15/CO-1215-03-02.webp",
+      "photos/2026-12-15/CO-1215-03-03.webp",
+      "photos/2026-12-15/CO-1215-03-04.webp",
+      "photos/2026-12-15/CO-1215-03-05.webp"
+    ],
+    "colors": [
+      "magenta",
+      "taupe brown",
+      "emerald green",
+      "cream"
+    ],
+    "sizes": "",
+    "source": "01-magenta.jpg",
+    "sources": [
+      "01-magenta.jpg",
+      "02-brown.jpg",
+      "03-green.jpg",
+      "04-cream-1.jpg",
+      "05-cream-2.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-04",
+    "date": "2026-12-15",
+    "category": "Shirts",
+    "title": "Pearl Studded Oversized Shirt",
+    "note": "Oversized button shirt with a pointed collar, scattered pearls and small metallic studs. Colours: Taupe, Red, Light Blue, Black, Pink.",
+    "image": "photos/2026-12-15/CO-1215-04-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-04-01.webp",
+      "photos/2026-12-15/CO-1215-04-02.webp",
+      "photos/2026-12-15/CO-1215-04-03.webp",
+      "photos/2026-12-15/CO-1215-04-04.webp",
+      "photos/2026-12-15/CO-1215-04-05.webp"
+    ],
+    "colors": [
+      "taupe",
+      "red",
+      "light blue",
+      "black",
+      "pink"
+    ],
+    "sizes": "",
+    "source": "01-taupe.jpg",
+    "sources": [
+      "01-taupe.jpg",
+      "02-red.jpg",
+      "03-light-blue.jpg",
+      "04-black.jpg",
+      "05-pink.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-05",
+    "date": "2026-12-15",
+    "category": "Sets",
+    "title": "Relaxed Tee and Straight Trouser Set",
+    "note": "Matching relaxed crew-neck tee and straight-leg drawstring trousers in lightweight linen-look fabric. Colours: Red.",
+    "image": "photos/2026-12-15/CO-1215-05.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-05.webp"
+    ],
+    "colors": [
+      "red"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-06",
+    "date": "2026-12-15",
+    "category": "Sets",
+    "title": "Relaxed Tee and Shorts Set",
+    "note": "Matching oversized tee and elastic-waist shorts with side pockets. Colours: Mustard, Red.",
+    "image": "photos/2026-12-15/CO-1215-06-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-06-01.webp",
+      "photos/2026-12-15/CO-1215-06-02.webp"
+    ],
+    "colors": [
+      "mustard",
+      "red"
+    ],
+    "sizes": "",
+    "source": "01-mustard.jpg",
+    "sources": [
+      "01-mustard.jpg",
+      "02-red.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-07",
+    "date": "2026-12-15",
+    "category": "Sets",
+    "title": "Relaxed Tee and Maxi Skirt Set",
+    "note": "Matching oversized tee and long drawstring maxi skirt. Colours: Mustard.",
+    "image": "photos/2026-12-15/CO-1215-07.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-07.webp"
+    ],
+    "colors": [
+      "mustard"
+    ],
+    "sizes": "",
+    "source": "01-mustard.jpg",
+    "sources": [
+      "01-mustard.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-08",
+    "date": "2026-12-15",
+    "category": "Sets",
+    "title": "Relaxed Tee and Wrap Skirt Set",
+    "note": "Matching oversized tee and long wrap skirt with a side tie. Colours: Red.",
+    "image": "photos/2026-12-15/CO-1215-08.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-08.webp"
+    ],
+    "colors": [
+      "red"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-09",
+    "date": "2026-12-15",
+    "category": "Tops",
+    "title": "Wave Line Back Print Oversized Knit Top",
+    "note": "Oversized knit top with a flowing wave-line print across the back and sleeves, mock neck and curved hem. Shown from the back. Colours: Red, Brown, White, Black.",
+    "image": "photos/2026-12-15/CO-1215-09-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-09-01.webp",
+      "photos/2026-12-15/CO-1215-09-02.webp",
+      "photos/2026-12-15/CO-1215-09-03.webp",
+      "photos/2026-12-15/CO-1215-09-04.webp"
+    ],
+    "colors": [
+      "red",
+      "brown",
+      "white",
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-red.jpg",
+    "sources": [
+      "01-red.jpg",
+      "02-brown.jpg",
+      "03-white.jpg",
+      "04-black.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-10",
+    "date": "2026-12-15",
+    "category": "Sets",
+    "title": "Beaded Strap Bubble Top and Wide-Leg Pants Set",
+    "note": "Bubble-hem camisole with wooden bead straps and matching wide-leg pants. Colours: Orange, White, Magenta, Brown, Red, Olive.",
+    "image": "photos/2026-12-15/CO-1215-10-01.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-10-01.webp",
+      "photos/2026-12-15/CO-1215-10-02.webp",
+      "photos/2026-12-15/CO-1215-10-03.webp",
+      "photos/2026-12-15/CO-1215-10-04.webp",
+      "photos/2026-12-15/CO-1215-10-05.webp",
+      "photos/2026-12-15/CO-1215-10-06.webp"
+    ],
+    "colors": [
+      "orange",
+      "white",
+      "magenta",
+      "brown",
+      "red",
+      "olive"
+    ],
+    "sizes": "",
+    "source": "01-orange.jpg",
+    "sources": [
+      "01-orange.jpg",
+      "02-white.jpg",
+      "03-magenta.jpg",
+      "04-brown.jpg",
+      "05-red.jpg",
+      "06-olive.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-11",
+    "date": "2026-12-15",
+    "category": "Shirts",
+    "title": "Botanical Print Rhinestone Button Shirt",
+    "note": "Cream shirt with a pointed collar, yellow botanical and bird print, and rhinestone buttons. Colours: Cream.",
+    "image": "photos/2026-12-15/CO-1215-11.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-11.webp"
+    ],
+    "colors": [
+      "cream"
+    ],
+    "sizes": "",
+    "source": "01-cream.jpg",
+    "sources": [
+      "01-cream.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-12",
+    "date": "2026-12-15",
+    "category": "Dresses",
+    "title": "Zigzag Paisley Shirt Dress",
+    "note": "Long button-front shirt dress with a bold zigzag paisley print and pearl-look buttons. Colours: Lime/Purple.",
+    "image": "photos/2026-12-15/CO-1215-12.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-12.webp"
+    ],
+    "colors": [
+      "lime/purple"
+    ],
+    "sizes": "",
+    "source": "01-dress.jpg",
+    "sources": [
+      "01-dress.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-13",
+    "date": "2026-12-15",
+    "category": "Dresses",
+    "title": "Patchwork Floral Shirt Dress",
+    "note": "Long green patchwork shirt dress with floral and geometric panels and colourful pom-pom buttons. Colours: Green.",
+    "image": "photos/2026-12-15/CO-1215-13.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-13.webp"
+    ],
+    "colors": [
+      "green"
+    ],
+    "sizes": "",
+    "source": "01-green.jpg",
+    "sources": [
+      "01-green.jpg"
+    ]
+  },
+  {
+    "code": "CO-1215-14",
+    "date": "2026-12-15",
+    "category": "Dresses",
+    "title": "Striped Button Shirt Dress",
+    "note": "Long relaxed shirt dress with horizontal earth-tone stripes, a stand collar and decorative buttons. Colours: Multicolour Stripe.",
+    "image": "photos/2026-12-15/CO-1215-14.webp",
+    "images": [
+      "photos/2026-12-15/CO-1215-14.webp"
+    ],
+    "colors": [
+      "multicolour stripe"
+    ],
+    "sizes": "",
+    "source": "01-stripe.jpg",
+    "sources": [
+      "01-stripe.jpg"
+    ]
+  },
+  {
     "code": "CO-1212-01",
     "date": "2026-12-12",
     "category": "Tops",
