@@ -1,5 +1,98 @@
 [
   {
+    "code": "CO-1227-01",
+    "date": "2026-12-27",
+    "category": "Dresses",
+    "title": "Drawstring Puff Sleeve Corset Midi Dress",
+    "note": "V-neck midi dress with drawstring puff sleeves, a fitted corset waist and a full gathered skirt. Colours: Yellow, Orange-Red, Magenta, Light Blue, White, Black.",
+    "image": "photos/2026-12-27/CO-1227-01-01.webp",
+    "images": [
+      "photos/2026-12-27/CO-1227-01-01.webp",
+      "photos/2026-12-27/CO-1227-01-02.webp",
+      "photos/2026-12-27/CO-1227-01-03.webp",
+      "photos/2026-12-27/CO-1227-01-04.webp",
+      "photos/2026-12-27/CO-1227-01-05.webp",
+      "photos/2026-12-27/CO-1227-01-06.webp"
+    ],
+    "colors": [
+      "yellow",
+      "orange-red",
+      "magenta",
+      "light blue",
+      "white",
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-yellow-puff-corset-dress.jpg",
+    "sources": [
+      "01-yellow-puff-corset-dress.jpg",
+      "02-orange-puff-corset-dress.jpg",
+      "03-magenta-puff-corset-dress.jpg",
+      "05-light-blue-puff-corset-dress.jpg",
+      "06-white-vneck-puff-dress.jpg",
+      "07-black-puff-corset-dress.jpg"
+    ]
+  },
+  {
+    "code": "CO-1227-02",
+    "date": "2026-12-27",
+    "category": "Dresses",
+    "title": "Halter Notch Neck Midi Dress",
+    "note": "White halter midi dress with a notched neckline, a fitted bodice and a full gathered skirt. Colours: White.",
+    "image": "photos/2026-12-27/CO-1227-02.webp",
+    "images": [
+      "photos/2026-12-27/CO-1227-02.webp"
+    ],
+    "colors": [
+      "white"
+    ],
+    "sizes": "",
+    "source": "04-white-halter-dress.jpg",
+    "sources": [
+      "04-white-halter-dress.jpg"
+    ]
+  },
+  {
+    "code": "CO-1227-03",
+    "date": "2026-12-27",
+    "category": "Dresses",
+    "title": "Ruched Halter Handkerchief Hem Dress",
+    "note": "Halter dress with a ruched bodice, ruffled halter straps and an asymmetric handkerchief hem. Colours: Pink, Hot Pink, Orange, Black, White, Lime, Mustard, Red.",
+    "image": "photos/2026-12-27/CO-1227-03-01.webp",
+    "images": [
+      "photos/2026-12-27/CO-1227-03-01.webp",
+      "photos/2026-12-27/CO-1227-03-02.webp",
+      "photos/2026-12-27/CO-1227-03-03.webp",
+      "photos/2026-12-27/CO-1227-03-04.webp",
+      "photos/2026-12-27/CO-1227-03-05.webp",
+      "photos/2026-12-27/CO-1227-03-06.webp",
+      "photos/2026-12-27/CO-1227-03-07.webp",
+      "photos/2026-12-27/CO-1227-03-08.webp"
+    ],
+    "colors": [
+      "pink",
+      "hot pink",
+      "orange",
+      "black",
+      "white",
+      "lime",
+      "mustard",
+      "red"
+    ],
+    "sizes": "",
+    "source": "08-pink-ruched-halter-dress.jpg",
+    "sources": [
+      "08-pink-ruched-halter-dress.jpg",
+      "09-hot-pink-ruched-halter-dress.jpg",
+      "10-orange-ruched-halter-dress.jpg",
+      "11-black-ruched-halter-dress.jpg",
+      "12-white-ruched-halter-dress.jpg",
+      "13-lime-ruched-halter-dress.jpg",
+      "14-mustard-ruched-halter-dress.jpg",
+      "15-red-ruched-halter-dress.jpg"
+    ]
+  },
+  {
     "code": "CO-1215-15",
     "date": "2026-12-15",
     "category": "Tops",
