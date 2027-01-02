@@ -1,5 +1,52 @@
 [
   {
+    "code": "CO-0102-01",
+    "date": "2027-01-02",
+    "category": "Dresses",
+    "title": "Sheer Bow Neck Cape Tiered Ruffle Dress",
+    "note": "Sheer maxi dress with a bow neck, flowing cape sleeves, a gathered bubble hem and tiered ruffles. Colours: Teal, Mustard, Black.",
+    "image": "photos/2027-01-02/CO-0102-01-01.webp",
+    "images": [
+      "photos/2027-01-02/CO-0102-01-01.webp",
+      "photos/2027-01-02/CO-0102-01-02.webp",
+      "photos/2027-01-02/CO-0102-01-03.webp"
+    ],
+    "colors": [
+      "teal",
+      "mustard",
+      "black"
+    ],
+    "sizes": "",
+    "source": "01-teal-sheer-bow-dress.jpg",
+    "sources": [
+      "01-teal-sheer-bow-dress.jpg",
+      "02-mustard-sheer-bow-dress.jpg",
+      "05-black-sheer-bow-dress.jpg"
+    ]
+  },
+  {
+    "code": "CO-0102-02",
+    "date": "2027-01-02",
+    "category": "Dresses",
+    "title": "Beaded Cape Pleated Cascade Ruffle Maxi Dress",
+    "note": "Pleated maxi dress with a beaded high neck, a sheer cape overlay, long sheer sleeves and cascading side ruffles. Colours: Ivory, Gunmetal.",
+    "image": "photos/2027-01-02/CO-0102-02-01.webp",
+    "images": [
+      "photos/2027-01-02/CO-0102-02-01.webp",
+      "photos/2027-01-02/CO-0102-02-02.webp"
+    ],
+    "colors": [
+      "ivory",
+      "gunmetal"
+    ],
+    "sizes": "",
+    "source": "03-ivory-beaded-cape-dress.jpg",
+    "sources": [
+      "03-ivory-beaded-cape-dress.jpg",
+      "04-gunmetal-beaded-cape-dress.jpg"
+    ]
+  },
+  {
     "code": "CO-1227-01",
     "date": "2026-12-27",
     "category": "Dresses",
